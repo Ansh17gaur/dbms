@@ -1,0 +1,25 @@
+er model conceot :
+ the entity relationship model is a concept framework used to represent the data and realtionship in a database. it helps in designing a database by defining entites , their attributes and the relationship between them 
+   . er diagram represts databasse schea graphically and can be easily converted into relation tables.
+   . they model real - world-object, making it easy to visualize data structre.
+   .er diagram are easy to understand even for no n techinical users.
+   . they provide a standarlizxed approch to viusalize data relationship and structre 
+
+   components of an er diagram 
+   1. entities: object of things in the real world that are distingishaible from other objects. example include "stduent" "course" and "teacher".
+   2 . attributes : characterstic or properties of an entuty for example for a student enitit attributes might include studnet iid, name and age 
+   3. relationship : associations between entities fopr example a "student " can enroll in a "course" establishing a relationship between these entites 
+   symbols used in er model:
+   rectanngle: represent entity
+   ecilipse reprent attributes 
+  diamonds: reprents relationship among entittes 
+  lines - stablish relationship 
+
+types of entity :
+strong which depend on other entity 
+weak entity - which depends on others 
+
+single attributes - age 
+multivalue attributes - name / mobile no 
+derived attribites - which is excated from one attributes like dob - age 
+composite attributes - 
